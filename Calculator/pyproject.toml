@@ -1,0 +1,7 @@
+# config file used by packaging tools
+
+[build-system]      = declare which build backend to use and which other dependencies are needed to build the project
+[project]           = used by build backends to specify the project's basic metatdata, such as dependencies, name, etc.
+[dependency-groups] = specifies dependencies for development tasks such as testing and linting.
+                       *Linting(the action)/Linter(the tool) = automated process for analyzing src code to detect bugs, syntax errors, etc. 
+[tool]              = holds tool-specific subtables. 

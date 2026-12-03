@@ -1,0 +1,1 @@
+# Entry point for initializing adapters and core services
