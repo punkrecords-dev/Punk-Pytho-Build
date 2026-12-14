@@ -1,0 +1,1 @@
+# State machine tracking Pi boot stages

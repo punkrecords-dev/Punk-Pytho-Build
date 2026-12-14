@@ -1,0 +1,1 @@
+# File transfer handler for boot assets
